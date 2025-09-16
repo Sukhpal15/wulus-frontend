@@ -1,0 +1,1157 @@
+[
+  {
+    "name": "index___ar",
+    "path": "/ar",
+    "component": "/home/wulus.com/public_html/pages/index.vue",
+    "chunkName": "pages/index",
+    "_name": "_56b7810a"
+  },
+  {
+    "name": "brands___en",
+    "path": "/brands",
+    "component": "/home/wulus.com/public_html/pages/brands.vue",
+    "chunkName": "pages/brands",
+    "_name": "_ad70f078"
+  },
+  {
+    "name": "cart___en",
+    "path": "/cart",
+    "component": "/home/wulus.com/public_html/pages/cart.vue",
+    "chunkName": "pages/cart",
+    "_name": "_cd5c29d0"
+  },
+  {
+    "name": "categories___en",
+    "path": "/categories",
+    "component": "/home/wulus.com/public_html/pages/categories.vue",
+    "chunkName": "pages/categories",
+    "_name": "_3c855fd8"
+  },
+  {
+    "name": "checkout___en",
+    "path": "/checkout",
+    "component": "/home/wulus.com/public_html/pages/checkout.vue",
+    "chunkName": "pages/checkout",
+    "_name": "_ca10eb84"
+  },
+  {
+    "name": "discount-levels___en",
+    "path": "/discount-levels",
+    "component": "/home/wulus.com/public_html/pages/discount-levels.vue",
+    "chunkName": "pages/discount-levels",
+    "_name": "_43e9a333"
+  },
+  {
+    "name": "flash-sale___en",
+    "path": "/flash-sale",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/index.vue",
+    "chunkName": "pages/flash-sale/index",
+    "_name": "_c3cf5102"
+  },
+  {
+    "name": "forgot-password___en",
+    "path": "/forgot-password",
+    "component": "/home/wulus.com/public_html/pages/forgot-password.vue",
+    "chunkName": "pages/forgot-password",
+    "_name": "_aa481e86"
+  },
+  {
+    "name": "index___fr",
+    "path": "/fr",
+    "component": "/home/wulus.com/public_html/pages/index.vue",
+    "chunkName": "pages/index",
+    "_name": "_56b7810a"
+  },
+  {
+    "name": "index___hi",
+    "path": "/hi",
+    "component": "/home/wulus.com/public_html/pages/index.vue",
+    "chunkName": "pages/index",
+    "_name": "_56b7810a"
+  },
+  {
+    "name": "login___en",
+    "path": "/login",
+    "component": "/home/wulus.com/public_html/pages/login.vue",
+    "chunkName": "pages/login",
+    "_name": "_205f2421"
+  },
+  {
+    "name": "razorpay-callback___en",
+    "path": "/razorpay-callback",
+    "component": "/home/wulus.com/public_html/pages/razorpay-callback.vue",
+    "chunkName": "pages/razorpay-callback",
+    "_name": "_1a196750"
+  },
+  {
+    "name": "register___en",
+    "path": "/register",
+    "component": "/home/wulus.com/public_html/pages/register.vue",
+    "chunkName": "pages/register",
+    "_name": "_440315ca"
+  },
+  {
+    "name": "search___en",
+    "path": "/search",
+    "component": "/home/wulus.com/public_html/pages/search.vue",
+    "chunkName": "pages/search",
+    "_name": "_2bf779a0"
+  },
+  {
+    "name": "shipping___en",
+    "path": "/shipping",
+    "component": "/home/wulus.com/public_html/pages/shipping.vue",
+    "chunkName": "pages/shipping",
+    "_name": "_2c08a6a6"
+  },
+  {
+    "name": "social-callback___en",
+    "path": "/social-callback",
+    "component": "/home/wulus.com/public_html/pages/social-callback.vue",
+    "chunkName": "pages/social-callback",
+    "_name": "_eccff546"
+  },
+  {
+    "name": "index___tr",
+    "path": "/tr",
+    "component": "/home/wulus.com/public_html/pages/index.vue",
+    "chunkName": "pages/index",
+    "_name": "_56b7810a"
+  },
+  {
+    "name": "track-order___en",
+    "path": "/track-order",
+    "component": "/home/wulus.com/public_html/pages/track-order.vue",
+    "chunkName": "pages/track-order",
+    "_name": "_f89e88f8"
+  },
+  {
+    "name": "brands___ar",
+    "path": "/ar/brands",
+    "component": "/home/wulus.com/public_html/pages/brands.vue",
+    "chunkName": "pages/brands",
+    "_name": "_ad70f078"
+  },
+  {
+    "name": "cart___ar",
+    "path": "/ar/cart",
+    "component": "/home/wulus.com/public_html/pages/cart.vue",
+    "chunkName": "pages/cart",
+    "_name": "_cd5c29d0"
+  },
+  {
+    "name": "categories___ar",
+    "path": "/ar/categories",
+    "component": "/home/wulus.com/public_html/pages/categories.vue",
+    "chunkName": "pages/categories",
+    "_name": "_3c855fd8"
+  },
+  {
+    "name": "checkout___ar",
+    "path": "/ar/checkout",
+    "component": "/home/wulus.com/public_html/pages/checkout.vue",
+    "chunkName": "pages/checkout",
+    "_name": "_ca10eb84"
+  },
+  {
+    "name": "discount-levels___ar",
+    "path": "/ar/discount-levels",
+    "component": "/home/wulus.com/public_html/pages/discount-levels.vue",
+    "chunkName": "pages/discount-levels",
+    "_name": "_43e9a333"
+  },
+  {
+    "name": "flash-sale___ar",
+    "path": "/ar/flash-sale",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/index.vue",
+    "chunkName": "pages/flash-sale/index",
+    "_name": "_c3cf5102"
+  },
+  {
+    "name": "forgot-password___ar",
+    "path": "/ar/forgot-password",
+    "component": "/home/wulus.com/public_html/pages/forgot-password.vue",
+    "chunkName": "pages/forgot-password",
+    "_name": "_aa481e86"
+  },
+  {
+    "name": "login___ar",
+    "path": "/ar/login",
+    "component": "/home/wulus.com/public_html/pages/login.vue",
+    "chunkName": "pages/login",
+    "_name": "_205f2421"
+  },
+  {
+    "name": "razorpay-callback___ar",
+    "path": "/ar/razorpay-callback",
+    "component": "/home/wulus.com/public_html/pages/razorpay-callback.vue",
+    "chunkName": "pages/razorpay-callback",
+    "_name": "_1a196750"
+  },
+  {
+    "name": "register___ar",
+    "path": "/ar/register",
+    "component": "/home/wulus.com/public_html/pages/register.vue",
+    "chunkName": "pages/register",
+    "_name": "_440315ca"
+  },
+  {
+    "name": "search___ar",
+    "path": "/ar/search",
+    "component": "/home/wulus.com/public_html/pages/search.vue",
+    "chunkName": "pages/search",
+    "_name": "_2bf779a0"
+  },
+  {
+    "name": "shipping___ar",
+    "path": "/ar/shipping",
+    "component": "/home/wulus.com/public_html/pages/shipping.vue",
+    "chunkName": "pages/shipping",
+    "_name": "_2c08a6a6"
+  },
+  {
+    "name": "social-callback___ar",
+    "path": "/ar/social-callback",
+    "component": "/home/wulus.com/public_html/pages/social-callback.vue",
+    "chunkName": "pages/social-callback",
+    "_name": "_eccff546"
+  },
+  {
+    "name": "track-order___ar",
+    "path": "/ar/track-order",
+    "component": "/home/wulus.com/public_html/pages/track-order.vue",
+    "chunkName": "pages/track-order",
+    "_name": "_f89e88f8"
+  },
+  {
+    "name": "brands___fr",
+    "path": "/fr/brands",
+    "component": "/home/wulus.com/public_html/pages/brands.vue",
+    "chunkName": "pages/brands",
+    "_name": "_ad70f078"
+  },
+  {
+    "name": "cart___fr",
+    "path": "/fr/cart",
+    "component": "/home/wulus.com/public_html/pages/cart.vue",
+    "chunkName": "pages/cart",
+    "_name": "_cd5c29d0"
+  },
+  {
+    "name": "categories___fr",
+    "path": "/fr/categories",
+    "component": "/home/wulus.com/public_html/pages/categories.vue",
+    "chunkName": "pages/categories",
+    "_name": "_3c855fd8"
+  },
+  {
+    "name": "checkout___fr",
+    "path": "/fr/checkout",
+    "component": "/home/wulus.com/public_html/pages/checkout.vue",
+    "chunkName": "pages/checkout",
+    "_name": "_ca10eb84"
+  },
+  {
+    "name": "discount-levels___fr",
+    "path": "/fr/discount-levels",
+    "component": "/home/wulus.com/public_html/pages/discount-levels.vue",
+    "chunkName": "pages/discount-levels",
+    "_name": "_43e9a333"
+  },
+  {
+    "name": "flash-sale___fr",
+    "path": "/fr/flash-sale",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/index.vue",
+    "chunkName": "pages/flash-sale/index",
+    "_name": "_c3cf5102"
+  },
+  {
+    "name": "forgot-password___fr",
+    "path": "/fr/forgot-password",
+    "component": "/home/wulus.com/public_html/pages/forgot-password.vue",
+    "chunkName": "pages/forgot-password",
+    "_name": "_aa481e86"
+  },
+  {
+    "name": "login___fr",
+    "path": "/fr/login",
+    "component": "/home/wulus.com/public_html/pages/login.vue",
+    "chunkName": "pages/login",
+    "_name": "_205f2421"
+  },
+  {
+    "name": "razorpay-callback___fr",
+    "path": "/fr/razorpay-callback",
+    "component": "/home/wulus.com/public_html/pages/razorpay-callback.vue",
+    "chunkName": "pages/razorpay-callback",
+    "_name": "_1a196750"
+  },
+  {
+    "name": "register___fr",
+    "path": "/fr/register",
+    "component": "/home/wulus.com/public_html/pages/register.vue",
+    "chunkName": "pages/register",
+    "_name": "_440315ca"
+  },
+  {
+    "name": "search___fr",
+    "path": "/fr/search",
+    "component": "/home/wulus.com/public_html/pages/search.vue",
+    "chunkName": "pages/search",
+    "_name": "_2bf779a0"
+  },
+  {
+    "name": "shipping___fr",
+    "path": "/fr/shipping",
+    "component": "/home/wulus.com/public_html/pages/shipping.vue",
+    "chunkName": "pages/shipping",
+    "_name": "_2c08a6a6"
+  },
+  {
+    "name": "social-callback___fr",
+    "path": "/fr/social-callback",
+    "component": "/home/wulus.com/public_html/pages/social-callback.vue",
+    "chunkName": "pages/social-callback",
+    "_name": "_eccff546"
+  },
+  {
+    "name": "track-order___fr",
+    "path": "/fr/track-order",
+    "component": "/home/wulus.com/public_html/pages/track-order.vue",
+    "chunkName": "pages/track-order",
+    "_name": "_f89e88f8"
+  },
+  {
+    "name": "brands___hi",
+    "path": "/hi/brands",
+    "component": "/home/wulus.com/public_html/pages/brands.vue",
+    "chunkName": "pages/brands",
+    "_name": "_ad70f078"
+  },
+  {
+    "name": "cart___hi",
+    "path": "/hi/cart",
+    "component": "/home/wulus.com/public_html/pages/cart.vue",
+    "chunkName": "pages/cart",
+    "_name": "_cd5c29d0"
+  },
+  {
+    "name": "categories___hi",
+    "path": "/hi/categories",
+    "component": "/home/wulus.com/public_html/pages/categories.vue",
+    "chunkName": "pages/categories",
+    "_name": "_3c855fd8"
+  },
+  {
+    "name": "checkout___hi",
+    "path": "/hi/checkout",
+    "component": "/home/wulus.com/public_html/pages/checkout.vue",
+    "chunkName": "pages/checkout",
+    "_name": "_ca10eb84"
+  },
+  {
+    "name": "discount-levels___hi",
+    "path": "/hi/discount-levels",
+    "component": "/home/wulus.com/public_html/pages/discount-levels.vue",
+    "chunkName": "pages/discount-levels",
+    "_name": "_43e9a333"
+  },
+  {
+    "name": "flash-sale___hi",
+    "path": "/hi/flash-sale",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/index.vue",
+    "chunkName": "pages/flash-sale/index",
+    "_name": "_c3cf5102"
+  },
+  {
+    "name": "forgot-password___hi",
+    "path": "/hi/forgot-password",
+    "component": "/home/wulus.com/public_html/pages/forgot-password.vue",
+    "chunkName": "pages/forgot-password",
+    "_name": "_aa481e86"
+  },
+  {
+    "name": "login___hi",
+    "path": "/hi/login",
+    "component": "/home/wulus.com/public_html/pages/login.vue",
+    "chunkName": "pages/login",
+    "_name": "_205f2421"
+  },
+  {
+    "name": "razorpay-callback___hi",
+    "path": "/hi/razorpay-callback",
+    "component": "/home/wulus.com/public_html/pages/razorpay-callback.vue",
+    "chunkName": "pages/razorpay-callback",
+    "_name": "_1a196750"
+  },
+  {
+    "name": "register___hi",
+    "path": "/hi/register",
+    "component": "/home/wulus.com/public_html/pages/register.vue",
+    "chunkName": "pages/register",
+    "_name": "_440315ca"
+  },
+  {
+    "name": "search___hi",
+    "path": "/hi/search",
+    "component": "/home/wulus.com/public_html/pages/search.vue",
+    "chunkName": "pages/search",
+    "_name": "_2bf779a0"
+  },
+  {
+    "name": "shipping___hi",
+    "path": "/hi/shipping",
+    "component": "/home/wulus.com/public_html/pages/shipping.vue",
+    "chunkName": "pages/shipping",
+    "_name": "_2c08a6a6"
+  },
+  {
+    "name": "social-callback___hi",
+    "path": "/hi/social-callback",
+    "component": "/home/wulus.com/public_html/pages/social-callback.vue",
+    "chunkName": "pages/social-callback",
+    "_name": "_eccff546"
+  },
+  {
+    "name": "track-order___hi",
+    "path": "/hi/track-order",
+    "component": "/home/wulus.com/public_html/pages/track-order.vue",
+    "chunkName": "pages/track-order",
+    "_name": "_f89e88f8"
+  },
+  {
+    "name": "seller-register___en",
+    "path": "/seller/register",
+    "component": "/home/wulus.com/public_html/pages/seller/register.vue",
+    "chunkName": "pages/seller/register",
+    "_name": "_01cfb6eb"
+  },
+  {
+    "name": "brands___tr",
+    "path": "/tr/brands",
+    "component": "/home/wulus.com/public_html/pages/brands.vue",
+    "chunkName": "pages/brands",
+    "_name": "_ad70f078"
+  },
+  {
+    "name": "cart___tr",
+    "path": "/tr/cart",
+    "component": "/home/wulus.com/public_html/pages/cart.vue",
+    "chunkName": "pages/cart",
+    "_name": "_cd5c29d0"
+  },
+  {
+    "name": "categories___tr",
+    "path": "/tr/categories",
+    "component": "/home/wulus.com/public_html/pages/categories.vue",
+    "chunkName": "pages/categories",
+    "_name": "_3c855fd8"
+  },
+  {
+    "name": "checkout___tr",
+    "path": "/tr/checkout",
+    "component": "/home/wulus.com/public_html/pages/checkout.vue",
+    "chunkName": "pages/checkout",
+    "_name": "_ca10eb84"
+  },
+  {
+    "name": "discount-levels___tr",
+    "path": "/tr/discount-levels",
+    "component": "/home/wulus.com/public_html/pages/discount-levels.vue",
+    "chunkName": "pages/discount-levels",
+    "_name": "_43e9a333"
+  },
+  {
+    "name": "flash-sale___tr",
+    "path": "/tr/flash-sale",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/index.vue",
+    "chunkName": "pages/flash-sale/index",
+    "_name": "_c3cf5102"
+  },
+  {
+    "name": "forgot-password___tr",
+    "path": "/tr/forgot-password",
+    "component": "/home/wulus.com/public_html/pages/forgot-password.vue",
+    "chunkName": "pages/forgot-password",
+    "_name": "_aa481e86"
+  },
+  {
+    "name": "login___tr",
+    "path": "/tr/login",
+    "component": "/home/wulus.com/public_html/pages/login.vue",
+    "chunkName": "pages/login",
+    "_name": "_205f2421"
+  },
+  {
+    "name": "razorpay-callback___tr",
+    "path": "/tr/razorpay-callback",
+    "component": "/home/wulus.com/public_html/pages/razorpay-callback.vue",
+    "chunkName": "pages/razorpay-callback",
+    "_name": "_1a196750"
+  },
+  {
+    "name": "register___tr",
+    "path": "/tr/register",
+    "component": "/home/wulus.com/public_html/pages/register.vue",
+    "chunkName": "pages/register",
+    "_name": "_440315ca"
+  },
+  {
+    "name": "search___tr",
+    "path": "/tr/search",
+    "component": "/home/wulus.com/public_html/pages/search.vue",
+    "chunkName": "pages/search",
+    "_name": "_2bf779a0"
+  },
+  {
+    "name": "shipping___tr",
+    "path": "/tr/shipping",
+    "component": "/home/wulus.com/public_html/pages/shipping.vue",
+    "chunkName": "pages/shipping",
+    "_name": "_2c08a6a6"
+  },
+  {
+    "name": "social-callback___tr",
+    "path": "/tr/social-callback",
+    "component": "/home/wulus.com/public_html/pages/social-callback.vue",
+    "chunkName": "pages/social-callback",
+    "_name": "_eccff546"
+  },
+  {
+    "name": "track-order___tr",
+    "path": "/tr/track-order",
+    "component": "/home/wulus.com/public_html/pages/track-order.vue",
+    "chunkName": "pages/track-order",
+    "_name": "_f89e88f8"
+  },
+  {
+    "name": "user-addresses___en",
+    "path": "/user/addresses",
+    "component": "/home/wulus.com/public_html/pages/user/addresses.vue",
+    "chunkName": "pages/user/addresses",
+    "_name": "_75b0d954"
+  },
+  {
+    "name": "user-compared___en",
+    "path": "/user/compared",
+    "component": "/home/wulus.com/public_html/pages/user/compared.vue",
+    "chunkName": "pages/user/compared",
+    "_name": "_584c9cca"
+  },
+  {
+    "name": "user-following___en",
+    "path": "/user/following",
+    "component": "/home/wulus.com/public_html/pages/user/following.vue",
+    "chunkName": "pages/user/following",
+    "_name": "_17aafac5"
+  },
+  {
+    "name": "user-orders___en",
+    "path": "/user/orders",
+    "component": "/home/wulus.com/public_html/pages/user/orders.vue",
+    "chunkName": "pages/user/orders",
+    "_name": "_5bd42a61"
+  },
+  {
+    "name": "user-profile___en",
+    "path": "/user/profile",
+    "component": "/home/wulus.com/public_html/pages/user/profile.vue",
+    "chunkName": "pages/user/profile",
+    "_name": "_d577c646"
+  },
+  {
+    "name": "user-vouchers___en",
+    "path": "/user/vouchers",
+    "component": "/home/wulus.com/public_html/pages/user/vouchers.vue",
+    "chunkName": "pages/user/vouchers",
+    "_name": "_815713fe"
+  },
+  {
+    "name": "user-wishlists___en",
+    "path": "/user/wishlists",
+    "component": "/home/wulus.com/public_html/pages/user/wishlists.vue",
+    "chunkName": "pages/user/wishlists",
+    "_name": "_9bd335fc"
+  },
+  {
+    "name": "seller-register___ar",
+    "path": "/ar/seller/register",
+    "component": "/home/wulus.com/public_html/pages/seller/register.vue",
+    "chunkName": "pages/seller/register",
+    "_name": "_01cfb6eb"
+  },
+  {
+    "name": "user-addresses___ar",
+    "path": "/ar/user/addresses",
+    "component": "/home/wulus.com/public_html/pages/user/addresses.vue",
+    "chunkName": "pages/user/addresses",
+    "_name": "_75b0d954"
+  },
+  {
+    "name": "user-compared___ar",
+    "path": "/ar/user/compared",
+    "component": "/home/wulus.com/public_html/pages/user/compared.vue",
+    "chunkName": "pages/user/compared",
+    "_name": "_584c9cca"
+  },
+  {
+    "name": "user-following___ar",
+    "path": "/ar/user/following",
+    "component": "/home/wulus.com/public_html/pages/user/following.vue",
+    "chunkName": "pages/user/following",
+    "_name": "_17aafac5"
+  },
+  {
+    "name": "user-orders___ar",
+    "path": "/ar/user/orders",
+    "component": "/home/wulus.com/public_html/pages/user/orders.vue",
+    "chunkName": "pages/user/orders",
+    "_name": "_5bd42a61"
+  },
+  {
+    "name": "user-profile___ar",
+    "path": "/ar/user/profile",
+    "component": "/home/wulus.com/public_html/pages/user/profile.vue",
+    "chunkName": "pages/user/profile",
+    "_name": "_d577c646"
+  },
+  {
+    "name": "user-vouchers___ar",
+    "path": "/ar/user/vouchers",
+    "component": "/home/wulus.com/public_html/pages/user/vouchers.vue",
+    "chunkName": "pages/user/vouchers",
+    "_name": "_815713fe"
+  },
+  {
+    "name": "user-wishlists___ar",
+    "path": "/ar/user/wishlists",
+    "component": "/home/wulus.com/public_html/pages/user/wishlists.vue",
+    "chunkName": "pages/user/wishlists",
+    "_name": "_9bd335fc"
+  },
+  {
+    "name": "seller-register___fr",
+    "path": "/fr/seller/register",
+    "component": "/home/wulus.com/public_html/pages/seller/register.vue",
+    "chunkName": "pages/seller/register",
+    "_name": "_01cfb6eb"
+  },
+  {
+    "name": "user-addresses___fr",
+    "path": "/fr/user/addresses",
+    "component": "/home/wulus.com/public_html/pages/user/addresses.vue",
+    "chunkName": "pages/user/addresses",
+    "_name": "_75b0d954"
+  },
+  {
+    "name": "user-compared___fr",
+    "path": "/fr/user/compared",
+    "component": "/home/wulus.com/public_html/pages/user/compared.vue",
+    "chunkName": "pages/user/compared",
+    "_name": "_584c9cca"
+  },
+  {
+    "name": "user-following___fr",
+    "path": "/fr/user/following",
+    "component": "/home/wulus.com/public_html/pages/user/following.vue",
+    "chunkName": "pages/user/following",
+    "_name": "_17aafac5"
+  },
+  {
+    "name": "user-orders___fr",
+    "path": "/fr/user/orders",
+    "component": "/home/wulus.com/public_html/pages/user/orders.vue",
+    "chunkName": "pages/user/orders",
+    "_name": "_5bd42a61"
+  },
+  {
+    "name": "user-profile___fr",
+    "path": "/fr/user/profile",
+    "component": "/home/wulus.com/public_html/pages/user/profile.vue",
+    "chunkName": "pages/user/profile",
+    "_name": "_d577c646"
+  },
+  {
+    "name": "user-vouchers___fr",
+    "path": "/fr/user/vouchers",
+    "component": "/home/wulus.com/public_html/pages/user/vouchers.vue",
+    "chunkName": "pages/user/vouchers",
+    "_name": "_815713fe"
+  },
+  {
+    "name": "user-wishlists___fr",
+    "path": "/fr/user/wishlists",
+    "component": "/home/wulus.com/public_html/pages/user/wishlists.vue",
+    "chunkName": "pages/user/wishlists",
+    "_name": "_9bd335fc"
+  },
+  {
+    "name": "seller-register___hi",
+    "path": "/hi/seller/register",
+    "component": "/home/wulus.com/public_html/pages/seller/register.vue",
+    "chunkName": "pages/seller/register",
+    "_name": "_01cfb6eb"
+  },
+  {
+    "name": "user-addresses___hi",
+    "path": "/hi/user/addresses",
+    "component": "/home/wulus.com/public_html/pages/user/addresses.vue",
+    "chunkName": "pages/user/addresses",
+    "_name": "_75b0d954"
+  },
+  {
+    "name": "user-compared___hi",
+    "path": "/hi/user/compared",
+    "component": "/home/wulus.com/public_html/pages/user/compared.vue",
+    "chunkName": "pages/user/compared",
+    "_name": "_584c9cca"
+  },
+  {
+    "name": "user-following___hi",
+    "path": "/hi/user/following",
+    "component": "/home/wulus.com/public_html/pages/user/following.vue",
+    "chunkName": "pages/user/following",
+    "_name": "_17aafac5"
+  },
+  {
+    "name": "user-orders___hi",
+    "path": "/hi/user/orders",
+    "component": "/home/wulus.com/public_html/pages/user/orders.vue",
+    "chunkName": "pages/user/orders",
+    "_name": "_5bd42a61"
+  },
+  {
+    "name": "user-profile___hi",
+    "path": "/hi/user/profile",
+    "component": "/home/wulus.com/public_html/pages/user/profile.vue",
+    "chunkName": "pages/user/profile",
+    "_name": "_d577c646"
+  },
+  {
+    "name": "user-vouchers___hi",
+    "path": "/hi/user/vouchers",
+    "component": "/home/wulus.com/public_html/pages/user/vouchers.vue",
+    "chunkName": "pages/user/vouchers",
+    "_name": "_815713fe"
+  },
+  {
+    "name": "user-wishlists___hi",
+    "path": "/hi/user/wishlists",
+    "component": "/home/wulus.com/public_html/pages/user/wishlists.vue",
+    "chunkName": "pages/user/wishlists",
+    "_name": "_9bd335fc"
+  },
+  {
+    "name": "seller-register___tr",
+    "path": "/tr/seller/register",
+    "component": "/home/wulus.com/public_html/pages/seller/register.vue",
+    "chunkName": "pages/seller/register",
+    "_name": "_01cfb6eb"
+  },
+  {
+    "name": "user-addresses___tr",
+    "path": "/tr/user/addresses",
+    "component": "/home/wulus.com/public_html/pages/user/addresses.vue",
+    "chunkName": "pages/user/addresses",
+    "_name": "_75b0d954"
+  },
+  {
+    "name": "user-compared___tr",
+    "path": "/tr/user/compared",
+    "component": "/home/wulus.com/public_html/pages/user/compared.vue",
+    "chunkName": "pages/user/compared",
+    "_name": "_584c9cca"
+  },
+  {
+    "name": "user-following___tr",
+    "path": "/tr/user/following",
+    "component": "/home/wulus.com/public_html/pages/user/following.vue",
+    "chunkName": "pages/user/following",
+    "_name": "_17aafac5"
+  },
+  {
+    "name": "user-orders___tr",
+    "path": "/tr/user/orders",
+    "component": "/home/wulus.com/public_html/pages/user/orders.vue",
+    "chunkName": "pages/user/orders",
+    "_name": "_5bd42a61"
+  },
+  {
+    "name": "user-profile___tr",
+    "path": "/tr/user/profile",
+    "component": "/home/wulus.com/public_html/pages/user/profile.vue",
+    "chunkName": "pages/user/profile",
+    "_name": "_d577c646"
+  },
+  {
+    "name": "user-vouchers___tr",
+    "path": "/tr/user/vouchers",
+    "component": "/home/wulus.com/public_html/pages/user/vouchers.vue",
+    "chunkName": "pages/user/vouchers",
+    "_name": "_815713fe"
+  },
+  {
+    "name": "user-wishlists___tr",
+    "path": "/tr/user/wishlists",
+    "component": "/home/wulus.com/public_html/pages/user/wishlists.vue",
+    "chunkName": "pages/user/wishlists",
+    "_name": "_9bd335fc"
+  },
+  {
+    "name": "index___en",
+    "path": "/",
+    "component": "/home/wulus.com/public_html/pages/index.vue",
+    "chunkName": "pages/index",
+    "_name": "_56b7810a"
+  },
+  {
+    "name": "user-order-id___ar",
+    "path": "/ar/user/order/:id?",
+    "component": "/home/wulus.com/public_html/pages/user/order/_id.vue",
+    "chunkName": "pages/user/order/_id",
+    "_name": "_b00958a6"
+  },
+  {
+    "name": "user-order-id___fr",
+    "path": "/fr/user/order/:id?",
+    "component": "/home/wulus.com/public_html/pages/user/order/_id.vue",
+    "chunkName": "pages/user/order/_id",
+    "_name": "_b00958a6"
+  },
+  {
+    "name": "user-order-id___hi",
+    "path": "/hi/user/order/:id?",
+    "component": "/home/wulus.com/public_html/pages/user/order/_id.vue",
+    "chunkName": "pages/user/order/_id",
+    "_name": "_b00958a6"
+  },
+  {
+    "name": "user-order-id___tr",
+    "path": "/tr/user/order/:id?",
+    "component": "/home/wulus.com/public_html/pages/user/order/_id.vue",
+    "chunkName": "pages/user/order/_id",
+    "_name": "_b00958a6"
+  },
+  {
+    "name": "all-category___ar",
+    "path": "/ar/all/:category",
+    "component": "/home/wulus.com/public_html/pages/all/_category/index.vue",
+    "chunkName": "pages/all/_category/index",
+    "_name": "_338f732c"
+  },
+  {
+    "name": "flash-sale-id___ar",
+    "path": "/ar/flash-sale/:id?",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/_id.vue",
+    "chunkName": "pages/flash-sale/_id",
+    "_name": "_02f7a4b2"
+  },
+  {
+    "name": "page-slug___ar",
+    "path": "/ar/page/:slug?",
+    "component": "/home/wulus.com/public_html/pages/page/_slug.vue",
+    "chunkName": "pages/page/_slug",
+    "_name": "_62dbc702"
+  },
+  {
+    "name": "shop-slug___ar",
+    "path": "/ar/shop/:slug?",
+    "component": "/home/wulus.com/public_html/pages/shop/_slug.vue",
+    "chunkName": "pages/shop/_slug",
+    "_name": "_316b2aa9"
+  },
+  {
+    "name": "all-category___fr",
+    "path": "/fr/all/:category",
+    "component": "/home/wulus.com/public_html/pages/all/_category/index.vue",
+    "chunkName": "pages/all/_category/index",
+    "_name": "_338f732c"
+  },
+  {
+    "name": "flash-sale-id___fr",
+    "path": "/fr/flash-sale/:id?",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/_id.vue",
+    "chunkName": "pages/flash-sale/_id",
+    "_name": "_02f7a4b2"
+  },
+  {
+    "name": "page-slug___fr",
+    "path": "/fr/page/:slug?",
+    "component": "/home/wulus.com/public_html/pages/page/_slug.vue",
+    "chunkName": "pages/page/_slug",
+    "_name": "_62dbc702"
+  },
+  {
+    "name": "shop-slug___fr",
+    "path": "/fr/shop/:slug?",
+    "component": "/home/wulus.com/public_html/pages/shop/_slug.vue",
+    "chunkName": "pages/shop/_slug",
+    "_name": "_316b2aa9"
+  },
+  {
+    "name": "all-category___hi",
+    "path": "/hi/all/:category",
+    "component": "/home/wulus.com/public_html/pages/all/_category/index.vue",
+    "chunkName": "pages/all/_category/index",
+    "_name": "_338f732c"
+  },
+  {
+    "name": "flash-sale-id___hi",
+    "path": "/hi/flash-sale/:id?",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/_id.vue",
+    "chunkName": "pages/flash-sale/_id",
+    "_name": "_02f7a4b2"
+  },
+  {
+    "name": "page-slug___hi",
+    "path": "/hi/page/:slug?",
+    "component": "/home/wulus.com/public_html/pages/page/_slug.vue",
+    "chunkName": "pages/page/_slug",
+    "_name": "_62dbc702"
+  },
+  {
+    "name": "shop-slug___hi",
+    "path": "/hi/shop/:slug?",
+    "component": "/home/wulus.com/public_html/pages/shop/_slug.vue",
+    "chunkName": "pages/shop/_slug",
+    "_name": "_316b2aa9"
+  },
+  {
+    "name": "all-category___tr",
+    "path": "/tr/all/:category",
+    "component": "/home/wulus.com/public_html/pages/all/_category/index.vue",
+    "chunkName": "pages/all/_category/index",
+    "_name": "_338f732c"
+  },
+  {
+    "name": "flash-sale-id___tr",
+    "path": "/tr/flash-sale/:id?",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/_id.vue",
+    "chunkName": "pages/flash-sale/_id",
+    "_name": "_02f7a4b2"
+  },
+  {
+    "name": "page-slug___tr",
+    "path": "/tr/page/:slug?",
+    "component": "/home/wulus.com/public_html/pages/page/_slug.vue",
+    "chunkName": "pages/page/_slug",
+    "_name": "_62dbc702"
+  },
+  {
+    "name": "shop-slug___tr",
+    "path": "/tr/shop/:slug?",
+    "component": "/home/wulus.com/public_html/pages/shop/_slug.vue",
+    "chunkName": "pages/shop/_slug",
+    "_name": "_316b2aa9"
+  },
+  {
+    "name": "user-order-id___en",
+    "path": "/user/order/:id?",
+    "component": "/home/wulus.com/public_html/pages/user/order/_id.vue",
+    "chunkName": "pages/user/order/_id",
+    "_name": "_b00958a6"
+  },
+  {
+    "name": "all-category-subCategory___ar",
+    "path": "/ar/all/:category?/:subCategory",
+    "component": "/home/wulus.com/public_html/pages/all/_category/_subCategory.vue",
+    "chunkName": "pages/all/_category/_subCategory",
+    "_name": "_53de24b7"
+  },
+  {
+    "name": "all-category-subCategory___fr",
+    "path": "/fr/all/:category?/:subCategory",
+    "component": "/home/wulus.com/public_html/pages/all/_category/_subCategory.vue",
+    "chunkName": "pages/all/_category/_subCategory",
+    "_name": "_53de24b7"
+  },
+  {
+    "name": "all-category-subCategory___hi",
+    "path": "/hi/all/:category?/:subCategory",
+    "component": "/home/wulus.com/public_html/pages/all/_category/_subCategory.vue",
+    "chunkName": "pages/all/_category/_subCategory",
+    "_name": "_53de24b7"
+  },
+  {
+    "name": "all-category-subCategory___tr",
+    "path": "/tr/all/:category?/:subCategory",
+    "component": "/home/wulus.com/public_html/pages/all/_category/_subCategory.vue",
+    "chunkName": "pages/all/_category/_subCategory",
+    "_name": "_53de24b7"
+  },
+  {
+    "name": "all-category___en",
+    "path": "/all/:category",
+    "component": "/home/wulus.com/public_html/pages/all/_category/index.vue",
+    "chunkName": "pages/all/_category/index",
+    "_name": "_338f732c"
+  },
+  {
+    "name": "flash-sale-id___en",
+    "path": "/flash-sale/:id?",
+    "component": "/home/wulus.com/public_html/pages/flash-sale/_id.vue",
+    "chunkName": "pages/flash-sale/_id",
+    "_name": "_02f7a4b2"
+  },
+  {
+    "name": "page-slug___en",
+    "path": "/page/:slug?",
+    "component": "/home/wulus.com/public_html/pages/page/_slug.vue",
+    "chunkName": "pages/page/_slug",
+    "_name": "_62dbc702"
+  },
+  {
+    "name": "shop-slug___en",
+    "path": "/shop/:slug?",
+    "component": "/home/wulus.com/public_html/pages/shop/_slug.vue",
+    "chunkName": "pages/shop/_slug",
+    "_name": "_316b2aa9"
+  },
+  {
+    "name": "main-brand___ar",
+    "path": "/ar/:main/brand",
+    "component": "/home/wulus.com/public_html/pages/_main/brand/index.vue",
+    "chunkName": "pages/_main/brand/index",
+    "_name": "_0e626f0b"
+  },
+  {
+    "name": "main-collection___ar",
+    "path": "/ar/:main/collection",
+    "component": "/home/wulus.com/public_html/pages/_main/collection/index.vue",
+    "chunkName": "pages/_main/collection/index",
+    "_name": "_1dc1fea0"
+  },
+  {
+    "name": "main-products___ar",
+    "path": "/ar/:main/products",
+    "component": "/home/wulus.com/public_html/pages/_main/products/index.vue",
+    "chunkName": "pages/_main/products/index",
+    "_name": "_2342d494"
+  },
+  {
+    "name": "main-brand___fr",
+    "path": "/fr/:main/brand",
+    "component": "/home/wulus.com/public_html/pages/_main/brand/index.vue",
+    "chunkName": "pages/_main/brand/index",
+    "_name": "_0e626f0b"
+  },
+  {
+    "name": "main-collection___fr",
+    "path": "/fr/:main/collection",
+    "component": "/home/wulus.com/public_html/pages/_main/collection/index.vue",
+    "chunkName": "pages/_main/collection/index",
+    "_name": "_1dc1fea0"
+  },
+  {
+    "name": "main-products___fr",
+    "path": "/fr/:main/products",
+    "component": "/home/wulus.com/public_html/pages/_main/products/index.vue",
+    "chunkName": "pages/_main/products/index",
+    "_name": "_2342d494"
+  },
+  {
+    "name": "main-brand___hi",
+    "path": "/hi/:main/brand",
+    "component": "/home/wulus.com/public_html/pages/_main/brand/index.vue",
+    "chunkName": "pages/_main/brand/index",
+    "_name": "_0e626f0b"
+  },
+  {
+    "name": "main-collection___hi",
+    "path": "/hi/:main/collection",
+    "component": "/home/wulus.com/public_html/pages/_main/collection/index.vue",
+    "chunkName": "pages/_main/collection/index",
+    "_name": "_1dc1fea0"
+  },
+  {
+    "name": "main-products___hi",
+    "path": "/hi/:main/products",
+    "component": "/home/wulus.com/public_html/pages/_main/products/index.vue",
+    "chunkName": "pages/_main/products/index",
+    "_name": "_2342d494"
+  },
+  {
+    "name": "main-brand___tr",
+    "path": "/tr/:main/brand",
+    "component": "/home/wulus.com/public_html/pages/_main/brand/index.vue",
+    "chunkName": "pages/_main/brand/index",
+    "_name": "_0e626f0b"
+  },
+  {
+    "name": "main-collection___tr",
+    "path": "/tr/:main/collection",
+    "component": "/home/wulus.com/public_html/pages/_main/collection/index.vue",
+    "chunkName": "pages/_main/collection/index",
+    "_name": "_1dc1fea0"
+  },
+  {
+    "name": "main-products___tr",
+    "path": "/tr/:main/products",
+    "component": "/home/wulus.com/public_html/pages/_main/products/index.vue",
+    "chunkName": "pages/_main/products/index",
+    "_name": "_2342d494"
+  },
+  {
+    "name": "main-product-id___ar",
+    "path": "/ar/:main/product/:id?",
+    "component": "/home/wulus.com/public_html/pages/_main/product/_id.vue",
+    "chunkName": "pages/_main/product/_id",
+    "_name": "_04781b5b"
+  },
+  {
+    "name": "main-product-id___fr",
+    "path": "/fr/:main/product/:id?",
+    "component": "/home/wulus.com/public_html/pages/_main/product/_id.vue",
+    "chunkName": "pages/_main/product/_id",
+    "_name": "_04781b5b"
+  },
+  {
+    "name": "main-product-id___hi",
+    "path": "/hi/:main/product/:id?",
+    "component": "/home/wulus.com/public_html/pages/_main/product/_id.vue",
+    "chunkName": "pages/_main/product/_id",
+    "_name": "_04781b5b"
+  },
+  {
+    "name": "main-product-id___tr",
+    "path": "/tr/:main/product/:id?",
+    "component": "/home/wulus.com/public_html/pages/_main/product/_id.vue",
+    "chunkName": "pages/_main/product/_id",
+    "_name": "_04781b5b"
+  },
+  {
+    "name": "all-category-subCategory___en",
+    "path": "/all/:category?/:subCategory",
+    "component": "/home/wulus.com/public_html/pages/all/_category/_subCategory.vue",
+    "chunkName": "pages/all/_category/_subCategory",
+    "_name": "_53de24b7"
+  },
+  {
+    "name": "main-brand___en",
+    "path": "/:main/brand",
+    "component": "/home/wulus.com/public_html/pages/_main/brand/index.vue",
+    "chunkName": "pages/_main/brand/index",
+    "_name": "_0e626f0b"
+  },
+  {
+    "name": "main-collection___en",
+    "path": "/:main/collection",
+    "component": "/home/wulus.com/public_html/pages/_main/collection/index.vue",
+    "chunkName": "pages/_main/collection/index",
+    "_name": "_1dc1fea0"
+  },
+  {
+    "name": "main-products___en",
+    "path": "/:main/products",
+    "component": "/home/wulus.com/public_html/pages/_main/products/index.vue",
+    "chunkName": "pages/_main/products/index",
+    "_name": "_2342d494"
+  },
+  {
+    "name": "main-product-id___en",
+    "path": "/:main/product/:id?",
+    "component": "/home/wulus.com/public_html/pages/_main/product/_id.vue",
+    "chunkName": "pages/_main/product/_id",
+    "_name": "_04781b5b"
+  }
+]

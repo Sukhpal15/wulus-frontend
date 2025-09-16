@@ -1,0 +1,260 @@
+{
+  "AccountLayout": {
+    "description": "Auto imported from components/AccountLayout.vue"
+  },
+  "AddressPopup": {
+    "description": "Auto imported from components/AddressPopup.vue"
+  },
+  "AjaxButton": {
+    "description": "Auto imported from components/AjaxButton.vue"
+  },
+  "BankPopup": {
+    "description": "Auto imported from components/BankPopup.vue"
+  },
+  "Banner": {
+    "description": "Auto imported from components/Banner.vue"
+  },
+  "BrandTile": {
+    "description": "Auto imported from components/BrandTile.vue"
+  },
+  "Breadcrumb": {
+    "description": "Auto imported from components/Breadcrumb.vue"
+  },
+  "CartList": {
+    "description": "Auto imported from components/CartList.vue"
+  },
+  "CartProductTile": {
+    "description": "Auto imported from components/CartProductTile.vue"
+  },
+  "CategoryListingLayout": {
+    "description": "Auto imported from components/CategoryListingLayout.vue"
+  },
+  "CategoryTile": {
+    "description": "Auto imported from components/CategoryTile.vue"
+  },
+  "CheckoutRight": {
+    "description": "Auto imported from components/CheckoutRight.vue"
+  },
+  "ComparedTile": {
+    "description": "Auto imported from components/ComparedTile.vue"
+  },
+  "Contact": {
+    "description": "Auto imported from components/Contact.vue"
+  },
+  "Countdown": {
+    "description": "Auto imported from components/Countdown.vue"
+  },
+  "DetailRight": {
+    "description": "Auto imported from components/DetailRight.vue"
+  },
+  "Discover": {
+    "description": "Auto imported from components/Discover.vue"
+  },
+  "Dropdown": {
+    "description": "Auto imported from components/Dropdown.vue"
+  },
+  "ErrorHandler": {
+    "description": "Auto imported from components/ErrorHandler.vue"
+  },
+  "Featured": {
+    "description": "Auto imported from components/Featured.vue"
+  },
+  "FeaturedBrands": {
+    "description": "Auto imported from components/FeaturedBrands.vue"
+  },
+  "FilterBrand": {
+    "description": "Auto imported from components/FilterBrand.vue"
+  },
+  "FilterCategory3": {
+    "description": "Auto imported from components/FilterCategory-3.vue"
+  },
+  "FilterCategory": {
+    "description": "Auto imported from components/FilterCategory.vue"
+  },
+  "FilterCategory2": {
+    "description": "Auto imported from components/FilterCategory2.vue"
+  },
+  "FilterCollection": {
+    "description": "Auto imported from components/FilterCollection.vue"
+  },
+  "FilterPrice": {
+    "description": "Auto imported from components/FilterPrice.vue"
+  },
+  "FilterRating": {
+    "description": "Auto imported from components/FilterRating.vue"
+  },
+  "FilterShipping": {
+    "description": "Auto imported from components/FilterShipping.vue"
+  },
+  "FlashProductTile": {
+    "description": "Auto imported from components/FlashProductTile.vue"
+  },
+  "FlashSale": {
+    "description": "Auto imported from components/FlashSale.vue"
+  },
+  "FlutterwavePayBtn": {
+    "description": "Auto imported from components/FlutterwavePayBtn.vue"
+  },
+  "FollowBtn": {
+    "description": "Auto imported from components/FollowBtn.vue"
+  },
+  "FooterTreeNode": {
+    "description": "Auto imported from components/FooterTreeNode.vue"
+  },
+  "GoToTopButton": {
+    "description": "Auto imported from components/GoToTopButton.vue"
+  },
+  "HomeHero": {
+    "description": "Auto imported from components/HomeHero.vue"
+  },
+  "ImagePopup": {
+    "description": "Auto imported from components/ImagePopup.vue"
+  },
+  "ImageSlider": {
+    "description": "Auto imported from components/ImageSlider.vue"
+  },
+  "IyzicoPayment": {
+    "description": "Auto imported from components/IyzicoPayment.vue"
+  },
+  "LazyArea": {
+    "description": "Auto imported from components/LazyArea.vue"
+  },
+  "LazyImage": {
+    "description": "Auto imported from components/LazyImage.vue"
+  },
+  "ListingLayout": {
+    "description": "Auto imported from components/ListingLayout.vue"
+  },
+  "OrderCancelPopup": {
+    "description": "Auto imported from components/OrderCancelPopup.vue"
+  },
+  "OrderTabbing": {
+    "description": "Auto imported from components/OrderTabbing.vue"
+  },
+  "OrderedStatus": {
+    "description": "Auto imported from components/OrderedStatus.vue"
+  },
+  "Pagination": {
+    "description": "Auto imported from components/Pagination.vue"
+  },
+  "PasswordField": {
+    "description": "Auto imported from components/PasswordField.vue"
+  },
+  "PayButton": {
+    "description": "Auto imported from components/PayButton.vue"
+  },
+  "PaymentGateways": {
+    "description": "Auto imported from components/PaymentGateways.vue"
+  },
+  "PaymentPopup": {
+    "description": "Auto imported from components/PaymentPopup.vue"
+  },
+  "PopOver": {
+    "description": "Auto imported from components/PopOver.vue"
+  },
+  "PriceFormat": {
+    "description": "Auto imported from components/PriceFormat.vue"
+  },
+  "ProductBanner": {
+    "description": "Auto imported from components/ProductBanner.vue"
+  },
+  "ProductImages": {
+    "description": "Auto imported from components/ProductImages.vue"
+  },
+  "ProductList": {
+    "description": "Auto imported from components/ProductList.vue"
+  },
+  "ProductReview": {
+    "description": "Auto imported from components/ProductReview.vue"
+  },
+  "ProductTab": {
+    "description": "Auto imported from components/ProductTab.vue"
+  },
+  "ProductTile": {
+    "description": "Auto imported from components/ProductTile.vue"
+  },
+  "ProductsDynamic": {
+    "description": "Auto imported from components/ProductsDynamic.vue"
+  },
+  "ProductsSlider": {
+    "description": "Auto imported from components/ProductsSlider.vue"
+  },
+  "QuantityNav": {
+    "description": "Auto imported from components/QuantityNav.vue"
+  },
+  "RatePopup": {
+    "description": "Auto imported from components/RatePopup.vue"
+  },
+  "RatingStar": {
+    "description": "Auto imported from components/RatingStar.vue"
+  },
+  "RazorpayPayment": {
+    "description": "Auto imported from components/RazorpayPayment.vue"
+  },
+  "SearchPopup": {
+    "description": "Auto imported from components/SearchPopup.vue"
+  },
+  "SearchedPorductTile": {
+    "description": "Auto imported from components/SearchedPorductTile.vue"
+  },
+  "ShippingAddressPopup": {
+    "description": "Auto imported from components/ShippingAddressPopup.vue"
+  },
+  "SiteFeature": {
+    "description": "Auto imported from components/SiteFeature.vue"
+  },
+  "Sitemap": {
+    "description": "Auto imported from components/Sitemap.vue"
+  },
+  "SitemapItem": {
+    "description": "Auto imported from components/SitemapItem.vue"
+  },
+  "SocialShare": {
+    "description": "Auto imported from components/SocialShare.vue"
+  },
+  "SortBy": {
+    "description": "Auto imported from components/SortBy.vue"
+  },
+  "Spinner": {
+    "description": "Auto imported from components/Spinner.vue"
+  },
+  "StaticSection": {
+    "description": "Auto imported from components/StaticSection.vue"
+  },
+  "StoreTile": {
+    "description": "Auto imported from components/StoreTile.vue"
+  },
+  "StripePayment": {
+    "description": "Auto imported from components/StripePayment.vue"
+  },
+  "StripePaymentBackup": {
+    "description": "Auto imported from components/StripePayment_backup.vue"
+  },
+  "SubCategoryTile": {
+    "description": "Auto imported from components/SubCategoryTile.vue"
+  },
+  "Subscription": {
+    "description": "Auto imported from components/Subscription.vue"
+  },
+  "SuggestedAjaxSlider": {
+    "description": "Auto imported from components/SuggestedAjaxSlider.vue"
+  },
+  "SuggestedProducts": {
+    "description": "Auto imported from components/SuggestedProducts.vue"
+  },
+  "TileShimmer": {
+    "description": "Auto imported from components/TileShimmer.vue"
+  },
+  "ToastMessage": {
+    "description": "Auto imported from components/ToastMessage.vue"
+  },
+  "TreeNode": {
+    "description": "Auto imported from components/TreeNode.vue"
+  },
+  "UserAddress": {
+    "description": "Auto imported from components/UserAddress.vue"
+  },
+  "Vouchers": {
+    "description": "Auto imported from components/Vouchers.vue"
+  }
+}
